@@ -1,0 +1,18 @@
+/* calendar.css: Calendar tab. */
+
+/* --- 3. CALENDAR TAB --- */
+.calh{display:flex;justify-content:space-between;align-items:center;margin:0 0 .625rem}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:.25rem;text-align:center}.cal>b{font-size:.75rem;font-weight:500;color:var(--mu)}
+.d{aspect-ratio:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:0;padding:2px;border:1px solid var(--hl);border-radius:.5rem;background:var(--sf);box-shadow:none;font-size:.8125rem;font-weight:400;position:relative}
+.d[data-act]{cursor:pointer}.d.on{background:var(--ag);border-color:var(--ag);color:var(--actx);font-weight:600}.d.now{color:var(--at);font-weight:600}.d.on.now{color:var(--actx)}.d.prot{box-shadow:inset 0 0 0 2px var(--am)}.d.sel{outline:2px solid var(--at);outline-offset:1px}
+.d-dots{display:flex;gap:2px;height:4px}
+.d-dots i{width:4px;height:4px;border-radius:50%;display:block}
+.d-dots i.h{background:var(--at)}.d-dots i.f{background:var(--gr)}.d-dots i.p{background:var(--am)}
+
+.hsplit{display:grid;gap:1.5rem;grid-template-columns:minmax(0,1fr);align-items:start}
+.hsplit>div{min-width:0}
+@media (min-width:960px){.hsplit{grid-template-columns:24rem minmax(0,1fr)}}
+.h-group{margin-top:1rem;padding-top:.875rem;border-top:1px solid var(--hl)}
+.h-group-title{font-size:.75rem;font-weight:600;text-transform:uppercase;letter-spacing:.04em;color:var(--mu);margin-bottom:.5rem}
+.hitem{padding:.375rem 0;font-size:.9375rem;display:flex;align-items:center;gap:.5rem}
+.rem-pill{font-size:.6875rem;padding:.1rem .45rem;border-radius:9999px;background:var(--sf2);color:var(--mu);white-space:nowrap;flex:none}

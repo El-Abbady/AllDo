@@ -1,0 +1,12 @@
+/* settings.css: Settings tab, theme swatches and keyboard shortcut rows. */
+
+.set-grid{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,24rem),1fr));align-items:start}
+.set-card{padding:1.25rem;display:grid;gap:.75rem}
+.th-opt{gap:.5rem}
+.th-opt.on{border-color:var(--ag);box-shadow:0 0 0 2px color-mix(in srgb,var(--ag) 25%,transparent)}
+.swatch{display:inline-block;width:.875rem;height:.875rem;border-radius:50%;flex:none}
+.sw-indigo{background:#EB8383}.sw-blue{background:#3D5BA9}.sw-palladian{background:#2C3B4D}
+.kb{display:grid;gap:.5rem}
+.kb-row{display:grid;grid-template-columns:minmax(8rem,auto) 1fr;gap:.25rem 1rem;align-items:center;font-size:.875rem}
+kbd{font:inherit;font-size:.75rem;padding:.125rem .5rem;border:1px solid var(--bd);border-radius:.375rem;background:var(--sf2);color:var(--tx);justify-self:start}
+@media (max-width:520px){.kb-row{grid-template-columns:1fr}}

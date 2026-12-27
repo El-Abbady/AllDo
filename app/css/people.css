@@ -1,0 +1,41 @@
+/* people.css: Birthdays and Subscriptions tabs, calendar highlights. */
+
+.badge{display:inline-grid;place-items:center;width:2.5rem;height:2.5rem;border-radius:.75rem;color:#fff;font-weight:600;font-size:1.0625rem;flex:none}
+.badge.sm{width:1.5rem;height:1.5rem;border-radius:.5rem;font-size:.75rem;margin-right:.25rem}
+.chip.warn{background:var(--ac);color:var(--actx);font-weight:600}
+
+.two-col{display:grid;gap:1.5rem;grid-template-columns:minmax(0,1fr);align-items:start}
+.two-col>div,.two-col>aside{min-width:0}
+@media (min-width:1100px){.two-col{grid-template-columns:minmax(0,1fr) 22rem}.two-col>aside{position:sticky;top:1rem}}
+.two-col .form>input,.two-col .form textarea{width:100%}
+
+.bd-hero{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1.125rem 1.25rem;margin-bottom:1rem;background:linear-gradient(135deg,var(--sf),color-mix(in srgb,var(--ab) 60%,var(--sf)))}
+.bd-big{font-size:1.5rem;font-weight:600;letter-spacing:-.02em;line-height:2rem}
+.bd-days{display:grid;justify-items:center;gap:0;padding:.5rem 1rem;border-radius:.75rem;background:var(--ab);color:var(--at);text-align:center}
+.bd-days b{font-size:1.75rem;line-height:2rem;font-variant-numeric:tabular-nums}
+.bd-days small{color:var(--at)}
+.bd-list,.sub-list{display:grid;gap:.625rem}
+.bd-card,.sub-card{display:flex;align-items:center;gap:.75rem;padding:.875rem 1rem;flex-wrap:wrap}
+.bd-card .grow,.sub-card .grow{min-width:10rem}
+.bd-card.soon{border-color:color-mix(in srgb,var(--am) 55%,var(--bd))}
+.note{font-style:normal;color:var(--fa)}
+.sub-card.paused{opacity:.65}
+.sub-renew{min-height:2rem;padding:0 .75rem;font-size:.8125rem}
+
+.spend{padding:1.125rem 1.25rem;margin-bottom:1rem;display:grid;gap:.75rem}
+.spend-col{display:grid;gap:.25rem;padding-top:.5rem;border-top:1px solid var(--hl)}
+.spend-col:first-of-type{border-top:0;padding-top:0}
+.spend-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.spend-big{display:block;font-size:1.625rem;line-height:2rem;font-weight:600;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+
+.up-strip{padding:.75rem 1rem;margin-bottom:1.25rem;display:grid;gap:.5rem}
+.up-chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.up-chip{gap:.5rem;min-height:2rem;padding:0 .75rem;font-size:.8125rem}
+.up-chip i{width:.5rem;height:.5rem;border-radius:50%;flex:none}
+.up-chip.b i{background:var(--rf)}
+.up-chip.r i{background:var(--fa)}
+.up-chip small{color:var(--mu)}
+.d-dots i.b{background:var(--rf)}
+.d-dots i.r{background:var(--fa)}
+.hitem .badge.sm{flex:none}
+.two-col .form{grid-template-columns:minmax(0,1fr)}

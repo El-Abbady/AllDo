@@ -1,0 +1,65 @@
+/* sidebar.css: Left navigation, theme switcher and the mini focus player. */
+
+/* Sidebar */
+nav{grid-column:1;position:sticky;top:0;height:100vh;display:flex;flex-direction:column;gap:.25rem;padding:1.25rem .75rem;background:var(--sf);border-right:1px solid var(--bd);z-index:4;overflow:hidden}
+.brand{display:flex;align-items:center;justify-content:space-between;gap:.75rem;padding:.25rem .25rem 1.25rem .75rem;font-size:1.125rem;font-weight:600;letter-spacing:-.01em}
+.brand-l{display:flex;align-items:center;gap:.75rem;overflow:hidden}
+.logo{width:1.75rem;height:1.75rem;color:var(--ac);flex:none}
+.nav-tog{width:2rem;height:2rem;min-height:0;padding:0;border-radius:.5rem;color:var(--mu);flex:none;box-shadow:none}
+nav button[data-act="tab"]{justify-content:flex-start;gap:.75rem;width:100%;min-height:2.75rem;padding:0 .75rem;border-color:transparent;background:none;box-shadow:none;color:var(--mu)}
+nav button[data-act="tab"] svg{flex:none}
+nav button[data-act="tab"] span{white-space:nowrap;overflow:hidden}
+nav button[data-act="tab"]:hover{background:var(--sf2)}
+nav button[data-act="tab"].on{background:var(--ab);color:var(--at);font-weight:600}
+
+.nav-bottom{margin-top:auto;display:grid;gap:.625rem}
+
+/* 3-Theme Monochrome Switcher in Sidebar */
+.theme-sw{display:grid;grid-template-columns:repeat(3,1fr);gap:.25rem;padding:.25rem;background:var(--sf2);border:1px solid var(--bd);border-radius:.625rem}
+.theme-sw button{min-height:2rem;height:2rem;padding:0;border:0;background:transparent;box-shadow:none;color:var(--mu);border-radius:.45rem}
+.theme-sw button:hover{color:var(--tx)}
+.theme-sw button.on{background:var(--sf);color:var(--at);box-shadow:var(--sh)}
+
+@media (min-width:721px){
+  body.nav-mini nav{padding:1.25rem .5rem;align-items:center}
+  body.nav-mini .brand{justify-content:center;padding:.25rem 0 1.25rem}
+  body.nav-mini .brand-l{display:none}
+  body.nav-mini nav button[data-act="tab"]{justify-content:center;padding:0;width:3rem}
+  body.nav-mini nav button[data-act="tab"] span{display:none}
+  body.nav-mini .theme-sw{grid-template-columns:1fr;width:2.75rem}
+}
+
+@media (min-width:721px) and (max-width:1100px){
+  body{grid-template-columns:4.25rem minmax(0,1fr)}
+  nav{padding:1.25rem .5rem;align-items:center}
+  main{padding:1.5rem 1.25rem 4rem}
+  .brand{justify-content:center;padding:.25rem 0 1.25rem}
+  .brand-l{display:none}
+  nav button[data-act="tab"]{justify-content:center;padding:0;width:3rem}
+  nav button[data-act="tab"] span{display:none}
+  .theme-sw{grid-template-columns:1fr;width:2.75rem}
+  .mini-foc{padding:.5rem .25rem;justify-items:center;text-align:center}
+  .mini-foc .mf-name{display:none}
+  .mini-foc .mf-top{flex-direction:column;gap:.35rem}
+  .mini-foc .mf-time{font-size:.8125rem}
+}
+
+/* Persistent Sidebar Mini Focus Player */
+.mini-foc{padding:.75rem;background:var(--sf2);border:1px solid var(--bd);border-radius:.75rem;display:grid;gap:.5rem}
+.mini-foc .mf-top{display:flex;align-items:center;justify-content:space-between;gap:.5rem}
+.mini-foc .mf-time{font-size:1.125rem;font-weight:600;font-variant-numeric:tabular-nums;color:var(--tx)}
+.mini-foc .mf-name{font-size:.75rem;color:var(--mu);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mini-foc .mf-btn{width:2rem;height:2rem;min-height:0;padding:0;border-radius:50%;background:var(--ac);border-color:var(--ac);color:var(--actx);flex:none;box-shadow:none}
+@media (min-width:721px){
+  body.nav-mini .mini-foc{padding:.5rem .25rem;justify-items:center;text-align:center}
+  body.nav-mini .mini-foc .mf-name{display:none}
+  body.nav-mini .mini-foc .mf-top{flex-direction:column;gap:.35rem}
+  body.nav-mini .mini-foc .mf-time{font-size:.8125rem}
+}
+@media (max-width:720px){.mini-foc{display:none}}
+
+/* one button that cycles the theme (shown on phones instead of the three buttons) */
+.theme-cycle{display:none;width:2.25rem;height:2.25rem;min-height:0;padding:0;border-radius:.625rem;flex:none;color:var(--mu);box-shadow:none}
+
+/* short label for the Subscriptions tab on phones */
+.lbl-short{display:none}

@@ -1,0 +1,81 @@
+/* themes.css: Color themes. Three palettes, chosen with data-theme on <html>. */
+
+/* Theme 1: High-Contrast Deep Indigo, Peachy Pink & Bluish Gray */
+:root, [data-theme="indigo"]{
+  --bg:#171026;
+  --sf:#231838;
+  --sf2:#2A1D44;
+  --bd:#423166;
+  --hl:#25193b;
+  --tx:#f7f3fa;
+  --mu:#b5c5c8;
+  --fa:#769DA3;
+  --ac:#EB8383;
+  --actx:#1f1333;
+  --ag:#EB8383;
+  --at:#f5a3a3;
+  --ab:#3a2757;
+  --am:#769DA3;
+  --amb:#213238;
+  --rd:#ff7878;
+  --rb:#3d1d2c;
+  --rf:#f26b6b;
+  --gr:#76b5a0;
+  --sw:#523e7a;
+  --sh:0 4px 14px rgb(10 6 18/.4);
+  color-scheme:dark;
+}
+
+/* Theme 2: Cobalt Blue, Cyan & Charcoal Dark (#3D5BA9 / #29ABE2 / #333333) */
+[data-theme="blue"]{
+  --bg:#11141a;
+  --sf:#1b2029;
+  --sf2:#262b36;
+  --bd:#333333;
+  --hl:#202530;
+  --tx:#f3f7fc;
+  --mu:#9eb0c7;
+  --fa:#677891;
+  --ac:#3D5BA9;
+  --actx:#ffffff;
+  --ag:#29ABE2;
+  --at:#56c4f2;
+  --ab:#1b324d;
+  --am:#f2a65a;
+  --amb:#38291c;
+  --rd:#f06e6e;
+  --rb:#381e24;
+  --rf:#eb5e5e;
+  --gr:#38c994;
+  --sw:#444b59;
+  --sh:0 4px 14px rgb(5 8 14/.42);
+  color-scheme:dark;
+}
+
+/* Theme 3: Palladian Cream, Anchorfish Blue & Burning Flame Light */
+[data-theme="palladian"]{
+  --bg:#EEE9DF;
+  --sf:#f7f4ed;
+  --sf2:#e3ddd1;
+  --bd:#C9C1B1;
+  --hl:#e6e0d4;
+  --tx:#1B2632;
+  --mu:#4e5c6b;
+  --fa:#8a8579;
+  --ac:#2C3B4D;
+  --actx:#EEE9DF;
+  --ag:#1B2632;
+  --at:#2C3B4D;
+  --ab:#dad3c5;
+  --am:#A35139;
+  --amb:#f5dfd5;
+  --rd:#A35139;
+  --rb:#f5ded6;
+  --rf:#b8583d;
+  --gr:#2e6f5e;
+  --sw:#b5ad9e;
+  --sh:0 2px 8px rgb(27 38 50/.07);
+  color-scheme:light;
+}
+
+:root{--acc:var(--ag);--card:var(--sf);--line:var(--bd);--muted:var(--mu);--hot:var(--am);--accbg:var(--ab);--no:var(--rd);--nobg:var(--rb);--ink:var(--tx)}

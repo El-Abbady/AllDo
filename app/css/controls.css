@@ -1,0 +1,39 @@
+/* controls.css: Custom dropdown, time picker and scrollbars. */
+
+/* Modern Custom Dropdown (.dd) & Custom Time Picker (.tp) */
+.dd,.tp{position:relative;display:inline-block;width:100%}
+.dd-btn,.tp-btn{width:100%;justify-content:space-between;gap:.5rem;min-height:2.45rem;padding:0 .75rem;background:var(--sf2);border:1px solid var(--bd);border-radius:.625rem;font-size:.875rem;font-weight:500;box-shadow:none;text-align:left;font-variant-numeric:tabular-nums}
+.dd-btn:hover,.tp-btn:hover{background:var(--sf2);border-color:color-mix(in srgb,var(--ag) 55%,var(--bd))}
+.dd.open .dd-btn,.tp.open .tp-btn{background:var(--sf);border-color:var(--ag);box-shadow:0 0 0 3px color-mix(in srgb,var(--ag) 22%,transparent)}
+.dd-btn:disabled{opacity:.5;cursor:not-allowed}
+.dd-lbl{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.dd-chev{flex:none;color:var(--mu);transition:transform .15s ease}
+.dd.open .dd-chev{transform:rotate(180deg);color:var(--at)}
+.dd-menu{position:absolute;top:calc(100% + 6px);left:0;right:0;min-width:10rem;max-height:14rem;overflow-y:auto;padding:.375rem;background:var(--sf);border:1px solid var(--bd);border-radius:.75rem;box-shadow:0 12px 28px rgb(0 0 0/.35);z-index:32;display:none;flex-direction:column;gap:.125rem}
+.dd.open .dd-menu{display:flex}
+.dd-opt{width:100%;justify-content:space-between;min-height:2.125rem;padding:0 .625rem;border:0;background:transparent;box-shadow:none;font-size:.875rem;font-weight:400;border-radius:.5rem;text-align:left}
+.dd-opt:hover{background:var(--sf2)}
+.dd-opt.on{background:var(--ab);color:var(--at);font-weight:600}
+
+/* Custom Time Popover */
+.tp-pop{position:absolute;top:calc(100% + 6px);right:0;width:15.5rem;padding:.625rem;background:var(--sf);border:1px solid var(--bd);border-radius:.875rem;box-shadow:0 14px 32px rgb(0 0 0/.4);z-index:33;display:none;gap:.625rem}
+.tp.open .tp-pop{display:grid}
+.tp.tp-left .tp-pop{right:auto;left:0}
+.tp-cols{display:grid;grid-template-columns:1fr 1fr;gap:.5rem}
+.tp-col-lbl{font-size:.6875rem;font-weight:600;text-transform:uppercase;letter-spacing:.05em;color:var(--mu);text-align:center;margin-bottom:.25rem}
+.tp-list{max-height:11.5rem;overflow-y:auto;display:grid;gap:.15rem;padding:.2rem;background:var(--sf2);border-radius:.625rem}
+.tp-cell{width:100%;min-height:1.95rem;padding:0;border:0;background:transparent;box-shadow:none;border-radius:.45rem;font-size:.875rem;font-variant-numeric:tabular-nums;color:var(--tx)}
+.tp-cell:hover{background:var(--sf)}
+.tp-cell.on{background:var(--ac);color:var(--actx);font-weight:600}
+.tp-presets{display:flex;flex-wrap:wrap;gap:.25rem;padding-top:.375rem;border-top:1px solid var(--hl)}
+.tp-pre{flex:1;min-width:2.6rem;min-height:1.75rem;padding:0 .35rem;font-size:.75rem;background:var(--sf2);border:0;box-shadow:none;border-radius:.4rem;color:var(--mu);font-variant-numeric:tabular-nums}
+.tp-pre:hover{color:var(--tx);background:var(--ab)}
+
+.row{display:flex;align-items:center;gap:.75rem}.grow{flex:1;min-width:0}
+.empty{color:var(--mu);padding:.75rem 0}
+
+/* Scrollbars */
+::-webkit-scrollbar{width:7px;height:7px}
+::-webkit-scrollbar-track{background:transparent}
+::-webkit-scrollbar-thumb{background:var(--bd);border-radius:9999px}
+::-webkit-scrollbar-thumb:hover{background:var(--sw)}

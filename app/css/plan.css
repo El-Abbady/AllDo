@@ -1,0 +1,11 @@
+/* plan.css: Now / Next bar and the Plan My Day toolbar. */
+
+.nn{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto;gap:1.25rem;align-items:start;padding:.875rem 1.125rem;margin-bottom:1.25rem}
+.nn.active{border-color:var(--ag)}
+.nn-cell{display:grid;gap:.125rem;min-width:0}
+.nn-cell>small:first-child{font-size:.6875rem;font-weight:600;text-transform:uppercase;letter-spacing:.05em;color:var(--at)}
+.nn-cell b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tl-bar{justify-content:space-between;flex-wrap:wrap}
+@media (max-width:860px){.nn{grid-template-columns:1fr 1fr}.nn>.pri{grid-column:1 / -1}}
+@media (max-width:520px){.nn{grid-template-columns:1fr}}
+.nn>.pri{align-self:center}

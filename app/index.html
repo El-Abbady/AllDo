@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AllDo — Do. Track. All.</title>
+<link rel="stylesheet" href="css/themes.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/controls.css">
+<link rel="stylesheet" href="css/sidebar.css">
+<link rel="stylesheet" href="css/overlays.css">
+<link rel="stylesheet" href="css/cards.css">
+<link rel="stylesheet" href="css/today.css">
+<link rel="stylesheet" href="css/focus.css">
+<link rel="stylesheet" href="css/timeline.css">
+<link rel="stylesheet" href="css/habits.css">
+<link rel="stylesheet" href="css/calendar.css">
+<link rel="stylesheet" href="css/settings.css">
+<link rel="stylesheet" href="css/people.css">
+<link rel="stylesheet" href="css/alarm.css">
+<link rel="stylesheet" href="css/responsive.css">
+<link rel="stylesheet" href="css/plan.css">
+<link rel="stylesheet" href="css/palette.css">
+<link rel="stylesheet" href="css/auth.css">
+</head>
+<body>
+<nav aria-label="Sections">
+  <div class="brand">
+    <div class="brand-l">
+      <svg class="logo" viewBox="0 0 32 32" aria-hidden="true">
+        <rect width="32" height="32" rx="8" fill="currentColor"/>
+        <path d="M9.5 23L16 9l6.5 14" fill="none" stroke="var(--actx)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M12.5 18l2.2 2 4.8-4.5" fill="none" stroke="var(--actx)" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span>AllDo</span>
+    </div>
+    <button class="nav-tog" data-act="navtog" aria-label="Toggle sidebar" title="Toggle sidebar (Ctrl+B)">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9 4v16"/></svg>
+    </button>
+  </div>
+  <button data-act="tab" data-v="today" title="Today (1)"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12.5 3 3 5-6"/></svg><span>Today</span></button>
+  <button data-act="tab" data-v="habits" title="Habits (2)"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3"/><path d="M18 3v4h-4M6 21v-4h4"/></svg><span>Habits</span></button>
+  <button data-act="tab" data-v="calendar" title="Calendar (3)"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="3"/><path d="M4 10h16M8 3v4M16 3v4"/></svg><span>Calendar</span></button>
+  <button data-act="tab" data-v="alarm" title="Alarm (4)"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M5 4 3 6M19 4l2 2"/></svg><span>Alarm</span></button>
+  <button data-act="tab" data-v="birthdays" title="Birthdays (5)"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg><span>Birthdays</span></button>
+  <button data-act="tab" data-v="subscriptions" title="Subscriptions (6)"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg><span class="lbl-long">Subscriptions</span><span class="lbl-short">Subs</span></button>
+  <button data-act="tab" data-v="settings" title="Settings (7)"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg><span>Settings</span></button>
+
+  <div class="nav-bottom">
+    <button class="pal-btn" data-pal-open title="Quick add and search (Ctrl+K)"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Quick add</span><kbd id="palKey">Ctrl K</kbd></button>
+    <div id="miniFoc"></div>
+    <div id="syncStat" class="sync" data-act="syncNow" role="status" hidden></div>
+    <button class="theme-cycle" data-act="themeNext" title="Change theme" aria-label="Change theme"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor"/></svg></button>
+    <div class="theme-sw" role="group" aria-label="Color Theme">
+      <button data-act="theme" data-th="indigo" title="Indigo & Peachy Pink" aria-label="Indigo Theme">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+      <button data-act="theme" data-th="blue" title="Cobalt & Cyan Dark" aria-label="Cobalt Dark Theme">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+      <button data-act="theme" data-th="palladian" title="Palladian & Anchorfish Blue" aria-label="Palladian Light Theme">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+      </button>
+    </div>
+  </div>
+</nav>
+<main id="app"></main>
+<div id="toast" role="status"></div>
+<div id="ring" role="alertdialog" aria-live="assertive"></div>
+<div id="ctx" role="menu"></div>
+<div id="pop" class="pop-menu" role="menu"></div>
+<div id="overlay"></div>
+<div id="palette" hidden></div>
+<div id="auth" hidden></div>
+<script src="js/config.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/daymath.js"></script>
+<script src="js/session.js"></script>
+<script src="js/state.js"></script>
+<script src="js/habit-logic.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/focus.js"></script>
+<script src="js/today.js"></script>
+<script src="js/habits.js"></script>
+<script src="js/calendar.js"></script>
+<script src="js/settings.js"></script>
+<script src="js/birthdays.js"></script>
+<script src="js/subscriptions.js"></script>
+<script src="js/reminders.js"></script>
+<script src="js/alarm.js"></script>
+<script src="js/sounds.js"></script>
+<script src="js/overlays.js"></script>
+<script src="js/events.js"></script>
+<script src="js/timeline.js"></script>
+<script src="js/backup.js"></script>
+<script src="js/quickparse.js"></script>
+<script src="js/plan.js"></script>
+<script src="js/quick.js"></script>
+<script src="js/palette.js"></script>
+<script src="js/merge.js"></script>
+<script src="js/cloud.js"></script>
+<script src="js/auth-ui.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+/* habits.css: Habits tab. */
+
+/* --- 2. HABITS TAB (MOBILE-SAFE & DRAGGABLE HORIZONTAL SLIDER) --- */
+.hab-layout{display:grid;gap:1.5rem;grid-template-columns:minmax(0,1fr);align-items:start}
+.hab-layout>div,.hab-layout>aside{min-width:0}
+@media (min-width:1180px){.hab-layout{grid-template-columns:minmax(0,1fr) 21rem}}
+.analytics-stack{display:grid;gap:1rem;grid-template-columns:minmax(0,1fr);margin-bottom:1.5rem}
+
+.hscroll{display:block;width:100%;max-width:100%;overflow-x:auto;overflow-y:hidden;padding-bottom:.625rem;margin-top:.75rem;cursor:grab;user-select:none;-webkit-user-select:none;scrollbar-width:thin;scrollbar-color:var(--sw) var(--sf2);-webkit-overflow-scrolling:touch}
+.hscroll.dragging{cursor:grabbing}
+.hscroll::-webkit-scrollbar{height:9px}
+.hscroll::-webkit-scrollbar-track{background:var(--sf2);border-radius:9999px}
+.hscroll::-webkit-scrollbar-thumb{background:var(--sw);border-radius:9999px}
+.hscroll::-webkit-scrollbar-thumb:hover{background:var(--at)}
+
+.heat-inner{width:46rem;min-width:46rem}
+@media (min-width:960px){.heat-inner{width:100%}}
+.heat-months{display:flex;justify-content:space-between;font-size:.75rem;color:var(--mu);padding:0 .125rem .375rem}
+.heat{display:grid;grid-auto-flow:column;grid-template-rows:repeat(7,1fr);grid-template-columns:repeat(53,minmax(0,1fr));gap:.25rem;width:100%}.heat i{display:block;aspect-ratio:1;border-radius:3px;background:var(--bd);min-width:0}
+
+.chart{display:flex;gap:.375rem;height:6.5rem;width:30rem;min-width:30rem;margin:0 0 .25rem}
+@media (min-width:721px){.chart{width:100%}}
+.col{flex:1;min-width:1.65rem;display:flex;flex-direction:column;align-items:center}.bw{flex:1;width:100%;display:flex;align-items:flex-end}.bw i{display:block;width:100%;background:var(--ag);border-radius:.25rem .25rem 0 0}.col small{font-size:.6875rem}
+
+.hab-grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fill,minmax(min(100%,18rem),1fr))}
+.hcard{padding:1.125rem;display:grid;gap:.75rem;cursor:pointer}
+.hcard.sel{border-color:var(--ag);box-shadow:0 0 0 1px var(--ag)}
+.hcard-metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem;padding:.625rem;background:var(--sf2);border-radius:.5rem;text-align:center}
+.hcard-metrics b{display:block;font-size:1.125rem;font-variant-numeric:tabular-nums}
+.hcard-metrics small{font-size:.6875rem}
+.dots7{display:flex;align-items:center;justify-content:space-between;gap:.25rem;padding-top:.25rem}
+.dots7 span{display:flex;flex-direction:column;align-items:center;gap:.2rem;font-size:.625rem;color:var(--mu)}
+.dots7 i{width:.625rem;height:.625rem;border-radius:50%;background:var(--bd);display:block;flex:none}
+.dots7 i.on{background:var(--ag)}
+.dots7 i.bad{background:var(--am)}
+
+.lb-card{padding:1.125rem;display:grid;gap:.875rem}
+.lb-stat{display:flex;align-items:center;justify-content:space-between;padding:.625rem .75rem;background:var(--sf2);border-radius:.5rem}
+.lb-row{display:flex;align-items:center;justify-content:space-between;gap:.5rem;font-size:.875rem;padding:.375rem 0;border-top:1px solid var(--hl)}
+.lb-row:first-child{border-top:0}
+
+.picks{display:flex;gap:.4rem;flex-wrap:wrap}
+.picks .dchip{border-radius:9999px;padding:0 .65rem;min-height:2rem;font-size:.8125rem}.picks .dchip.on{background:var(--ac);border-color:var(--ac);color:var(--actx);font-weight:600}
+.form{display:grid;gap:.75rem;padding:1.125rem}

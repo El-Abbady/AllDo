@@ -1,0 +1,25 @@
+/* auth.css: sign in screen and the sync status line in the sidebar. */
+
+#auth{position:fixed;inset:0;z-index:60;background:var(--bg);display:grid;place-items:center;padding:1.5rem;overflow:auto}
+#auth[hidden]{display:none}
+.auth-card{width:min(100%,24rem);background:var(--sf);border:1px solid var(--bd);border-radius:1rem;box-shadow:var(--sh);padding:2rem;display:grid;gap:1.125rem}
+.auth-card h1{font-size:1.5rem;line-height:2rem;margin-bottom:.25rem}
+.auth-form{display:grid;gap:.875rem}
+.auth-form label{display:grid;gap:.375rem;font-size:.8125rem;color:var(--mu)}
+.auth-form input{width:100%}
+.auth-pw{position:relative;display:block}
+.auth-pw input{padding-right:4.5rem}
+.auth-pw button{position:absolute;right:.25rem;top:50%;transform:translateY(-50%);min-height:1.75rem;padding:0 .625rem;border:0;background:transparent;box-shadow:none;color:var(--at);font-size:.8125rem}
+.auth-form .pri{min-height:2.5rem}
+.auth-msg{font-size:.875rem;padding:.625rem .75rem;border-radius:.5rem}
+.auth-msg.err{background:var(--rb);color:var(--rd)}
+.auth-msg.ok{background:var(--ab);color:var(--at)}
+.sync{display:flex;align-items:center;gap:.5rem;padding:.375rem .625rem;border-radius:.5rem;font-size:.75rem;color:var(--mu);cursor:pointer}
+.sync[hidden]{display:none}
+.sync:hover{background:var(--sf2)}
+.sync i{width:.5rem;height:.5rem;border-radius:50%;background:var(--gr);flex:none}
+.sync.syncing i{background:var(--at)}
+.sync.offline i{background:var(--am)}
+.sync.error i{background:var(--rd)}
+@media (min-width:721px){body.nav-mini .sync span{display:none}body.nav-mini .sync{justify-content:center}}
+@media (min-width:721px) and (max-width:1100px){.sync span{display:none}.sync{justify-content:center}}

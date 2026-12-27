@@ -1,0 +1,19 @@
+/* palette.css: Ctrl+K quick add and command palette. */
+
+#palette{position:fixed;inset:0;z-index:55;background:rgb(0 0 0/.5);backdrop-filter:blur(2px);display:flex;justify-content:center;align-items:flex-start;padding:14vh 1rem 1rem}
+#palette[hidden]{display:none}
+.pal-box{width:min(100%,38rem);background:var(--sf);border:1px solid var(--bd);border-radius:1rem;box-shadow:0 20px 50px rgb(0 0 0/.4);overflow:hidden}
+.pal-box input{width:100%;border:0;border-bottom:1px solid var(--bd);border-radius:0;background:transparent;padding:1rem 1.125rem;font-size:1rem;min-height:3.25rem}
+.pal-box input:focus{box-shadow:none;background:transparent}
+#palList{max-height:19rem;overflow-y:auto;padding:.375rem;display:grid;gap:.125rem}
+.pal-item{width:100%;justify-content:space-between;gap:1rem;min-height:2.5rem;padding:0 .75rem;border:0;background:transparent;box-shadow:none;border-radius:.5rem;font-weight:400;text-align:left}
+.pal-item span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pal-item small{flex:none;color:var(--mu)}
+.pal-item.on{background:var(--ab);color:var(--at)}
+.pal-item.on small{color:var(--at)}
+.pal-foot{padding:.625rem 1rem;border-top:1px solid var(--hl)}
+.pal-btn{width:100%;justify-content:flex-start;gap:.625rem;min-height:2.375rem;padding:0 .75rem;background:var(--sf2);color:var(--mu);box-shadow:none}
+.pal-btn kbd{margin-left:auto;font:inherit;font-size:.6875rem;padding:.0625rem .375rem;border:1px solid var(--bd);border-radius:.25rem;background:var(--sf)}
+@media (min-width:721px){body.nav-mini .pal-btn span,body.nav-mini .pal-btn kbd{display:none}body.nav-mini .pal-btn{justify-content:center;padding:0}}
+@media (min-width:721px) and (max-width:1100px){.pal-btn span,.pal-btn kbd{display:none}.pal-btn{justify-content:center;padding:0}}
+@media (max-width:720px){.pal-btn{display:none}}

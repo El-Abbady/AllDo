@@ -1,0 +1,7 @@
+/* cards.css: Shared card styles and the List / Timeline switch. */
+
+/* Cards & Common Elements */
+.card,.habit,.todos,.form,.stats div,.tb,.group{background:var(--sf);border:1px solid var(--bd);border-radius:.75rem;box-shadow:var(--sh);transition:border-color .15s;min-width:0}
+.habit:hover,.group:hover,.card:hover{border-color:color-mix(in srgb,var(--ag) 50%,var(--bd))}
+.seg{display:inline-flex;padding:.25rem;border-radius:.625rem;background:var(--sf2)}
+.seg button{min-height:2rem;border:0;background:none;box-shadow:none;color:var(--mu)}.seg button.on{background:var(--sf);color:var(--tx);box-shadow:var(--sh)}
