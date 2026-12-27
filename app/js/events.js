@@ -41,7 +41,13 @@ document.addEventListener('click', e => {
 
   const a = b.dataset.act, t = TODAY(), h = S.habits.find(x => x.id === b.dataset.h);
 
-  if (a === 'theme') { setTheme(b.dataset.th); }
+  if (a === 'setTab') { setTab = b.dataset.v; render(); }
+  else if (a === 'pinSetup') { openPin('set'); }
+  else if (a === 'pinChange') { openPin('verify-change'); }
+  else if (a === 'pinDisable') { openPin('verify-disable'); }
+  else if (a === 'pinLockNow') { lockNow(); }
+  else if (a === 'pinToggleHide') { setPinAutoHide(!pinAutoHide()); render(); }
+  else if (a === 'theme') { setTheme(b.dataset.th); }
   else if (a === 'themeNext') { const o = ['indigo', 'blue', 'palladian'], n = o[(o.indexOf(themeNow()) + 1) % 3]; setTheme(n); toast('Theme: ' + THEME_NAMES[n]); }
   else if (a === 'ddTog') {
     const wrap = b.closest('.dd'), wasOpen = wrap.classList.contains('open');

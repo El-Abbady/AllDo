@@ -1,0 +1,94 @@
+/* pin.css: 4-digit PIN lock overlay matching active theme. */
+#pinLock {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  background: color-mix(in srgb, var(--bg) 82%, transparent);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+#pinLock[hidden] { display: none !important; }
+.pin-card {
+  width: min(100%, 22rem);
+  padding: 2rem 1.75rem;
+  border-radius: 1.25rem;
+  background: var(--sf);
+  border: 1px solid var(--bd);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+  display: grid;
+  gap: 1.25rem;
+  text-align: center;
+  justify-items: center;
+}
+.pin-head { display: grid; gap: .35rem; }
+.pin-head h2 { margin: 0; font-size: 1.25rem; }
+.pin-head small { color: var(--mu); }
+.pin-dots {
+  display: flex;
+  gap: .875rem;
+  justify-content: center;
+  margin: .25rem 0;
+}
+.pin-dot {
+  width: .875rem;
+  height: .875rem;
+  border-radius: 50%;
+  border: 2px solid var(--bd);
+  background: transparent;
+  transition: transform .15s ease, background .15s ease, border-color .15s ease;
+}
+.pin-dot.on {
+  background: var(--ag);
+  border-color: var(--ag);
+  transform: scale(1.1);
+}
+.pin-dots.shake { animation: pinShake .32s ease; }
+@keyframes pinShake {
+  0%, 100% { transform: translateX(0); }
+  20%, 60% { transform: translateX(-8px); }
+  40%, 80% { transform: translateX(8px); }
+}
+.pin-err {
+  min-height: 1.25rem;
+  font-size: .8125rem;
+  color: #f87171;
+}
+.pin-pad {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: .75rem;
+  width: 100%;
+  max-width: 16.5rem;
+}
+.pin-key {
+  height: 3.5rem;
+  border-radius: .875rem;
+  border: 1px solid var(--bd);
+  background: var(--sf2);
+  color: var(--tx);
+  font-size: 1.25rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  transition: background .12s ease, transform .08s ease;
+}
+.pin-key:hover { background: var(--sf3, color-mix(in srgb, var(--sf2) 80%, var(--tx))); }
+.pin-key:active { transform: scale(.94); }
+.pin-key.empty { visibility: hidden; pointer-events: none; }
+.pin-key.fn { font-size: .95rem; font-weight: 500; color: var(--mu); }
+.pin-cancel {
+  border: 0;
+  background: none;
+  color: var(--mu);
+  font-size: .875rem;
+  cursor: pointer;
+  padding: .25rem .75rem;
+}
+.pin-cancel:hover { color: var(--tx); }

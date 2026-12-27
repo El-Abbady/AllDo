@@ -1,12 +1,26 @@
-/* settings.css: Settings tab, theme swatches and keyboard shortcut rows. */
+/* settings.css: Option C Tabbed Settings layout, theme swatches, and keyboard shortcut rows. */
 
-.set-grid{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,24rem),1fr));align-items:start}
-.set-card{padding:1.25rem;display:grid;gap:.75rem}
+.set-wrap{max-width:52rem;margin:0 auto;display:grid;gap:1.25rem;width:100%}
+.set-tabs{display:inline-flex;gap:.25rem;padding:.25rem;background:var(--sf2);border:1px solid var(--bd);border-radius:.875rem;justify-self:start;flex-wrap:wrap}
+.set-tab{border:0;background:transparent;color:var(--mu);padding:.5rem 1rem;border-radius:.625rem;font-size:.875rem;font-weight:500;cursor:pointer;min-height:2.25rem;box-shadow:none;transition:background .15s ease,color .15s ease}
+.set-tab:hover{color:var(--tx)}
+.set-tab.on{background:var(--sf);color:var(--tx);box-shadow:0 1px 3px rgba(0,0,0,.2)}
+.set-pane{display:grid;gap:1rem}
+.set-card{padding:1.25rem 1.375rem;display:grid;gap:.875rem}
+.set-row{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.set-row-info{display:grid;gap:.2rem;flex:1;min-width:12rem}
+.set-row-info b{font-size:.9375rem}
+.set-row-info small{color:var(--mu)}
+.set-divider{height:1px;background:var(--bd);margin:.125rem 0}
 .th-opt{gap:.5rem}
 .th-opt.on{border-color:var(--ag);box-shadow:0 0 0 2px color-mix(in srgb,var(--ag) 25%,transparent)}
 .swatch{display:inline-block;width:.875rem;height:.875rem;border-radius:50%;flex:none}
 .sw-indigo{background:#EB8383}.sw-blue{background:#3D5BA9}.sw-palladian{background:#2C3B4D}
 .kb{display:grid;gap:.5rem}
-.kb-row{display:grid;grid-template-columns:minmax(8rem,auto) 1fr;gap:.25rem 1rem;align-items:center;font-size:.875rem}
+.kb-row{display:grid;grid-template-columns:minmax(9rem,auto) 1fr;gap:.25rem 1rem;align-items:center;font-size:.875rem}
 kbd{font:inherit;font-size:.75rem;padding:.125rem .5rem;border:1px solid var(--bd);border-radius:.375rem;background:var(--sf2);color:var(--tx);justify-self:start}
-@media (max-width:520px){.kb-row{grid-template-columns:1fr}}
+@media (max-width:520px){
+  .set-tabs{display:flex;width:100%}
+  .set-tab{flex:1;text-align:center;padding:.5rem .5rem}
+  .kb-row{grid-template-columns:1fr}
+}

@@ -79,7 +79,7 @@ function paintStatus() {
 function accountBlock() {
   const s = sessionGet(); if (!s) return '';
   return `<div style="padding:.875rem;background:var(--sf2);border-radius:.75rem;display:grid;gap:.5rem">
-    <b>Account</b><small>Signed in as ${esc(s.user.email)}</small><small id="acctStat">${esc(statusText())}</small>
+    <small>Signed in as ${esc(s.user.email)}</small><small id="acctStat">${esc(statusText())}</small>
     <div class="row" style="flex-wrap:wrap"><button class="pri" data-act="syncNow">Sync Now</button><button class="danger" data-act="signOut">${armed === 'signout' ? 'Tap Again to Sign Out' : 'Sign Out'}</button></div></div>`;
 }
 function expireSession() { localStorage.removeItem(SESSION_KEY); showAuth('Your session ended. Please sign in again.'); }
